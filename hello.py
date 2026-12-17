@@ -1,4 +1,4 @@
-number = 1
-while number <= 5:
-    print(number)
-    number += 1
+print("Hello, World!")
+print("Welcome to Python programming journey!")
+print("I am learning Python,Git and GitHub.")
+
